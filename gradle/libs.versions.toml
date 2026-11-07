@@ -1,0 +1,22 @@
+# 依赖集中管理：build.gradle.kts 里用 `libs.xxx` 引用。
+# 版本均来自原 pom.xml，2026-11-07 已逐个验证坐标可解析。
+
+[versions]
+paper-api = "1.20.4-R0.1-SNAPSHOT"
+matlib-all = "b409d6a"
+guizhan-lib-plugin = "1.7.6"
+lombok = "1.18.48" # 原 pom.xml 为 1.18.34，JDK 26 下 TypeTag.UNKNOWN 缺失导致注解处理器初始化失败
+packetevents-spigot = "2.11.2-SNAPSHOT"
+adventure-api = "4.25.0"
+shadow = "9.6.1"
+
+[libraries]
+paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paper-api" }
+matlib-all = { module = "com.github.m1919810.matlib:matlib-all", version.ref = "matlib-all" }
+guizhan-lib-plugin = { module = "net.guizhanss:GuizhanLibPlugin", version.ref = "guizhan-lib-plugin" }
+lombok = { module = "org.projectlombok:lombok", version.ref = "lombok" }
+packetevents-spigot = { module = "com.github.retrooper:packetevents-spigot", version.ref = "packetevents-spigot" }
+adventure-api = { module = "net.kyori:adventure-api", version.ref = "adventure-api" }
+
+[plugins]
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }

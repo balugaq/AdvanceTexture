@@ -1,0 +1,58 @@
+name: Request Help
+description: Request help
+labels: [ "help wanted" ]
+assignees:
+  - balugaq
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Welcome to the AdvanceTexture Issue Tracker
+        You are requesting help to resolve an issue with AdvanceTexture.
+
+        <strong><i>You must fill out the fields marked with an asterisk (*)</i></strong>
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      description: Before reporting, you need to confirm
+      options:
+        - label: You have searched the [list of known issues](https://github.com/balugaq/AdvanceTexture/issues) and have not found the same issue
+          required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Issue Description
+      description: |
+        Describe the issue you want to report in detail
+        Providing detailed information can help us process the issue faster
+      placeholder: Simply saying "it doesn't work" doesn't help developers to locate the problem.
+    validations:
+      required: true
+
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Minecraft Version
+      description: Please fill in the Minecraft version of your server
+    validations:
+      required: true
+
+  - type: textarea
+    id: related-plugins
+    attributes:
+      label: Related Plugins & Resource Pack
+      description: |
+        List the Slimefun / addon versions on your server (if any) and the resource pack you use.
+        For model mapping issues, also include the item ID and your customIdPaths config.
+    validations:
+      required: true
+
+  - type: input
+    id: version-plugin
+    attributes:
+      label: Plugin Version
+      description: |
+        Please fill in the plugin version
